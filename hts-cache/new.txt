@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+19:23:25	140739/140739	---MCZ	200	added ('OK')	text/html	date:Wed,%2011%20Feb%202026%2013:23:25%20GMT	https://demo.awaikenthemes.com/landing/petronus-html/	C:/Users/Lenovo/Pictures/Others/Petronus/demo.awaikenthemes.com/landing/petronus-html/index.html	(from )
+19:23:25	46/46	---MCZ	200	added ('OK')	text/plain	etag:W/%2267c1c6bb-1a%22	https://demo.awaikenthemes.com/robots.txt		(from )
